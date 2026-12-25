@@ -60,11 +60,6 @@ export function Layout({ children }: LayoutProps): JSX.Element {
         defaultTitle={data.site.siteMetadata.name}
       >
         <meta name="description" content={data.site.siteMetadata.description} />
-        <script
-          defer
-          src="https://static.cloudflareinsights.com/beacon.min.js"
-          data-cf-beacon='{"token":"82b6de855bf44322927edb4d9e4160b2"}'
-         />
       </Helmet>
       {children}
     </React.StrictMode>
